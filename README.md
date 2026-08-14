@@ -14,14 +14,14 @@ I am a passionate Frontend Developer dedicated to crafting modern, fast, and ful
 
 ## 🚀 مشاريع مميزة | Featured Projects
 
-### 2️⃣ Omni Panel 📊
+### 1️⃣ Omni Panel 📊
 * **المنظومة / Ecosystem:** لوحة تحكم ذكية وشاملة لإدارة تطبيقات الـ SaaS ومتاجر الملابس.
 * **نقاط القوة / Key Features:** التركيز العالي على معالجة البيانات، إدارة الحالات المعقدة (State Management)، منطق التحقق من الحسابات، وتقديم تقارير ورسوم بيانية تفصيلية.
 * **التقنيات / Tech Stack:** `Next.js`, `React`, `Tailwind CSS`, `Firebase Auth & Firestore`.
 * 🔗 **[عرض المستودع (Repository)](https://github.com/zain-zaqout/omni-panel) • [المعاينة الحية (Live Demo)](https://omni-panel-alpha.vercel.app/login)**
 
 
-### 1️⃣ Madar Express 🚢
+### 2️⃣ Madar Express 🚢
 * **المنظومة / Ecosystem:** نظام لوجستي متكامل لشحن البضائع الدولي وإصدار بوالص الشحن.
 * **نقاط القوة / Key Features:** واجهة تسويقية جذابة (Why Us)، لوحة تحكم إدارية (Dashboard) متطورة، ومركز عمليات متكامل يحتوي على نظام محادثة حية للدعم الفني.
 * **التقنيات / Tech Stack:** `Next.js`, `React`, `Tailwind CSS`.
